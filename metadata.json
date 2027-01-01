@@ -1,0 +1,6 @@
+{
+  "name": "Fatura Pro",
+  "description": "Offline Moroccan commercial invoice notepad with full customization, A4 PDF and PNG export, printing, and direct WhatsApp sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
